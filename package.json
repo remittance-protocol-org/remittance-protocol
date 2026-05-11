@@ -1,0 +1,14 @@
+{
+  "name": "remittance-protocol",
+  "version": "0.1.0",
+  "description": "Modular cross-border remittance SDK on Stellar",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "12.3.0"
+  },
+  "license": "MIT"
+}
